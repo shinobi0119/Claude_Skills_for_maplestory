@@ -5,37 +5,35 @@ description: Use when a MapleStory Classic World player asks what an item, scrol
 
 # MapleStory Classic Item Prices
 
-Get prices from the Cozy Markets Data API with the bundled script. It handles the key, caching, name matching and errors. Never give a price from memory.
+Refer to **https://cozy.markets/items** for information about MapleStory Classic items and their prices. Never give a price from memory.
 
 ## 1. Ask first
 
 You need the **item** and the **world** (Windia or Zenith; prices differ). For equipment, also ask whether it is clean (never scrolled), or its stats and slots left. Ask for everything missing in one message, then wait.
 
-## 2. Run the script
+## 2. Look the item up
 
-The script is in this skill's folder. Use its full path if you are working elsewhere.
+**Start with the items page.** Open https://cozy.markets/items, find the item by name, and open its own page (`https://cozy.markets/items/<item_id>`). Check that the page shows the player's world. If you only have web search, search `site:cozy.markets/items "<item name>"`; a search result can be old, so say so if you quote one.
+
+**Use the Data API** if the page won't open or lacks what you need, and the `COZY_KEY` environment variable is set. The API has no name search, so filter the full list:
 
 ```bash
-python3 scripts/cozy_price.py price "ilbi" --world windia
+curl -sS --fail-with-body --compressed -H "Authorization: Bearer $COZY_KEY" \
+  "https://cozy.markets/trade-api/dev/v1/usual-prices?world=windia" -o /tmp/cozy-windia.json
+jq --arg q "ilbi" '{world, updated_at, next_update_at, items: [.items[] | select(.name | ascii_downcase | contains($q))]}' /tmp/cozy-windia.json
 ```
 
-| Need | Command |
-|---|---|
-| Price by name | `price "<name>" --world <world>` |
-| Is it rising? Should I wait? | `history <item_id> --world <world>` (`item_id` comes from `price`) |
-| Movers, most traded, market level | `trends --world <world>` |
-| Is this seller flagged? | `scammer "<name>" --world <world>` |
+Write the search words in lowercase. Reuse the saved file until `next_update_at`; it is about 0.5 MB, so never print it whole. For price history, trends and seller warnings, see `references/api.md`.
 
 ## 3. Pick the right item
 
-Read `match` in the output:
-
-- `exact`: use it. Two rows with different `gender` are different items, so ask which one.
-- `partial`: if one row clearly fits, use it and state its full name. Otherwise list the options and ask.
-- `suggestion`: a spelling guess. Confirm with the player before quoting.
-- `none`: expand slang and retry with the main words ("WG" is Work Gloves; "glove att 60" finds the glove attack 60% scroll). If it still finds nothing, the item may be too rare to have a price. Say that.
+- **One item fits:** use it and state its full name.
+- **Several fit:** list them and ask. Two items with the same name but different `gender` are different items.
+- **Nothing fits:** expand slang and retry with one main word ("WG" is Work Gloves; for "glove att 60" search "gloves for att"). If it still isn't there, the item may be too rare to have a price. Say that.
 
 ## 4. Pick the right number
+
+These are the API's field names. On the items page, use the figure that means the same.
 
 | Player's item | Field | If null |
 |---|---|---|
@@ -57,27 +55,27 @@ Read `match` in the output:
 > Based on sales over the last day (412 sold this week). Updated 27 Dec, 18:04 UTC.
 > [Prices from Cozy Markets](https://cozy.markets/items/300)
 
-Take every number from the script's output, not from this example. Link the item's `url`. Call the price an estimate. If the player named a price, say how far above or below it is, in percent. If `stale` is true, say the data is an older copy.
+Take every number from the page or API, not from this example. Link the item's page. Call the price an estimate. If the player named a price, say how far above or below it is, in percent.
 
-**Sellers:** report the `level` ("scam" is repeated or planned, "caution" is one confirmed case), the `evidence` and the `until` date. If `source` is "manual", the name was typed by hand and may not be the real character, so say that. No label means "not on the list", not "safe".
+**Sellers** (API `/scammers`): ignore labels whose `until` has passed. Report the `level` ("scam" is repeated or planned, "caution" is one confirmed case), the `evidence` and the `until` date. If `source` is "manual", the name was typed by hand and may not be the real character, so say that. No label means "not on the list", not "safe".
 
 ## If it fails
 
-Tell the player what the error means and give https://cozy.markets/items to check by hand. Don't substitute a price from memory or another site without saying so.
+Tell the player what went wrong and give them https://cozy.markets/items to check themselves. They can paste what they see, and you can explain it. Don't use a price from memory or another site without saying so.
 
-| `error` | Do |
+| Problem | Do |
 |---|---|
-| `no_key`, `bad_key`, `app_not_approved` | See Setup |
-| `rate_limited` | Wait a minute, retry once |
-| `not_ready`, `network_error` | Retry once in a few minutes; check the network allows `cozy.markets` |
-| `blocked_by_site` | Stop. Don't try to get around the bot check |
-| `no_usual_price` | Too few listings or sales right now |
+| Page shows "Just a moment..." or a 403 web page | It's the site's bot check. Don't try to get around it. Use the API if `COZY_KEY` is set, otherwise ask the player to look |
+| API 401 or 403 with a JSON error | The key is missing, old or no longer approved. See Setup |
+| API 404 | No usual price right now |
+| API 429 | Wait a minute, retry once |
+| API 503 | Retry once in a few minutes |
 
-## Setup
+## Setup (optional, for the API)
 
 1. Apply for a free key at https://cozy.markets/developers. Applications are reviewed by hand.
 2. Set it as the environment variable `COZY_KEY`.
 
-Never ask for the key in chat, print it, or commit it. If the environment adds the key to requests itself, set `COZY_KEY` to any placeholder such as `cozy_placeholder`.
+Never ask for the key in chat, print it, or commit it.
 
 For fields or endpoints not covered here, read `references/api.md`.

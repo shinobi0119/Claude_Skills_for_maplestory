@@ -1,6 +1,6 @@
 # Cozy Markets Data API
 
-Condensed from https://cozy.markets/developers (as of 2026-12-27). Read this if the script can't run or a field is unclear.
+Condensed from https://cozy.markets/developers (as of 2026-12-27). Needs a key in `COZY_KEY`.
 
 - Base URL: `https://cozy.markets/trade-api/dev/v1`. JSON, GET only.
 - Auth: `Authorization: Bearer cozy_...` or `X-Api-Key: cozy_...`. Server-side only (no CORS).

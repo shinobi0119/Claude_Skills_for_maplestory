@@ -18,21 +18,12 @@ The skills load by themselves when you open this repository in Claude Code. To u
 mkdir -p ~/.claude/skills && cp -r .claude/skills/maplestory-* ~/.claude/skills/
 ```
 
-## Set up item prices
+## Item prices
+
+Prices come from https://cozy.markets/items. Some AI tools can't open that page because of its bot check. For those, the skill can use the Cozy Markets Data API instead:
 
 1. Apply for a free key at https://cozy.markets/developers.
 2. Set it as the environment variable `COZY_KEY`. Never commit it.
-3. Try it (needs Python 3.9 or later):
-
-```bash
-python3 .claude/skills/maplestory-item-prices/scripts/cozy_price.py price "white potion" --world windia
-```
-
-## Tests
-
-```bash
-python3 tests/test_cozy_price.py
-```
 
 ## Credits
 
