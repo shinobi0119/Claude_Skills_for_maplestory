@@ -1,6 +1,6 @@
 # Claude Code Skills for MapleStory Classic World
 
-Skills that help an AI agent answer questions about global MapleStory Classic World. Each one asks for missing details (class, level, world, location) before it answers.
+Skills that help an AI agent answer questions about global MapleStory Classic World. Each one asks for missing details (class, level, world, location, goals) before it answers.
 
 | Skill | Answers |
 |---|---|
@@ -8,6 +8,7 @@ Skills that help an AI agent answer questions about global MapleStory Classic Wo
 | `maplestory-navigation` | Where is this NPC, monster or map, and how do I get there? |
 | `maplestory-item-prices` | What is this worth, and is the price fair? |
 | `maplestory-stats` | Where should my AP go? |
+| `maplestory-skill-points` | Which skills should I put SP into, and in what order? |
 | `maplestory-grinding` | Where should I train? |
 
 ## Install
