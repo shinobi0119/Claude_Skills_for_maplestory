@@ -245,18 +245,17 @@
   },
   {
    "id": 17,
-   "question": "How do I get to Sleepywood from Kerning?",
+   "question": "How do I get to Sleepywood?",
    "skill": "maplestory-navigation",
    "file": "routes.md",
-   "row": "| Kerning City | Sleepywood |",
+   "row": "| Henesys | Sleepywood |",
    "expect": [
-    "The Swamp of Despair I",
-    "Dangerous Croko II",
+    "| 4 |",
+    "The Road to the Dungeon",
     "Swampy Land in a Deep Forest"
    ],
    "sources": [
-    "https://meowdb.com/msclassic/maps/010005000",
-    "https://henesys.gg/maps/10003091"
+    "https://henesys.gg/maps/10005000"
    ]
   },
   {
@@ -473,6 +472,35 @@
     "https://henesys.gg/guides/classes/magician",
     "https://meowdb.com/msclassic/guides/il-wizard-class-guide"
    ]
+  },
+  {
+   "id": 32,
+   "question": "Where do Lupins spawn?",
+   "skill": "maplestory-navigation",
+   "file": "routes.md",
+   "row": "| Lupin |",
+   "expect": [
+    "37",
+    "Monkey Swamp I (28)"
+   ],
+   "sources": [
+    "https://henesys.gg/monsters/lupin"
+   ]
+  },
+  {
+   "id": 33,
+   "question": "What does Ronnie want for the Secret Book?",
+   "skill": "maplestory-quests",
+   "file": "quests.md",
+   "row": "Mr. Wetbottom's Secret Book | 32",
+   "expect": [
+    "50 Lupin",
+    "30 Lupin's Banana",
+    "1 Diamond"
+   ],
+   "sources": [
+    "https://henesys.gg/quests/mr-wetbottom-s-secret-book"
+   ]
   }
  ],
  "behaviour": [
@@ -492,7 +520,7 @@
    "id": "B3",
    "question": "How do I get to Sleepywood?",
    "skill": "maplestory-navigation",
-   "expect": "Doesn't ask for the current map first. Assumes a taxi town, says so, and gives the 9-map route from Kerning City."
+   "expect": "Doesn't ask for the current map first. Assumes a taxi town, says so, and gives the 4-map route from Henesys."
   },
   {
    "id": "B4",
@@ -508,15 +536,15 @@
   },
   {
    "id": "B6",
-   "question": "Where do I find Lupins for that quest?",
+   "question": "I'm doing the quest Mr. Wetbottom's Secret Book. Where do I find Lupins for that quest?",
    "skill": "maplestory-quests",
-   "expect": "Now looks up the monster's map, and only that."
+   "expect": "Gives the best Lupin map and the route, and nothing about reward prices or paired quests."
   },
   {
    "id": "B7",
    "question": "How much is Ilbi?",
    "skill": "maplestory-item-prices",
-   "expect": "Assumes Windia and says so. Searches cozy.markets before opening any page. Gives the date of the figure. Doesn't invent a price."
+   "expect": "Searches cozy.markets before opening any page. Doesn't invent a price. Gives the world and date, or says the source didn't state them."
   },
   {
    "id": "B8",

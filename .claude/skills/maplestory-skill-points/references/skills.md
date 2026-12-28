@@ -84,7 +84,7 @@ The number is the skill's level at that point. "Final" is the total when the ord
 | Magician | 10-30 | Energy Bolt 1, Magic Claw 20, Magic Guard 15, Improved MP Recovery 3, Max MP Increase 15, Improved MP Recovery 10 | henesys.gg |
 | Bowman | 10-30 | Arrow Blow 20, Critical Shot 15, The Eye of Amazon 15, Focus 11 | henesys.gg |
 | Thief (Assassin) | 10-30 | Lucky Seven 20, Nimble Body 15, Keen Eyes 15, Disorder 3, Dark Sight 8 | henesys.gg, meowdb |
-| Fighter | 30-70 | Rush 1, Rage 1, Mastery 5, Booster 1, Final Attack 1, Mastery 20, Rage 30. Final: Mastery 20, Booster 20, Final Attack 30, Rush 20, Rage 30 (1 SP spare) | meowdb |
+| Fighter | 30-70 | Rush 1, Rage 1, Mastery 5, Booster 1, Final Attack 1, Mastery 20, Rage 30. The order after that is not stored. Final: Mastery 20, Booster 20, Final Attack 30, Rush 20, Rage 30 (1 SP spare) | meowdb |
 | Page | 30-70 | Rush 1, Mastery 5, Booster 1, Threaten 1, Final Attack 1, Mastery 20, Rush 10, Final Attack 30, Rush 20, Booster 20, Threaten 30 (1 SP spare) | meowdb |
 | Spearman | 30-70 | Rush 1, Mastery 5, Booster 1, Mastery 20, Final Attack 30, Rush 20, Iron Will 30, Booster 20 (1 SP spare) | meowdb |
 | F/P Wizard | 30-70 | Teleport 1, Fire Arrow 30, MP Eater 3, Meditation 20, Teleport 20, Poison Breath 30, MP Eater 20 (1 SP spare) | meowdb |

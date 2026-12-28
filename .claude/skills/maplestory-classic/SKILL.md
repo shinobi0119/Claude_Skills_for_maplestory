@@ -31,7 +31,7 @@ Example: "Where should I train? I'm 32" gets a map for level 32, then "What clas
 
 1. **The skill's `references/` file.** Search it for the player's row instead of reading all of it. If the row is there, answer from it without going online.
 2. **Web search limited to `meowdb.com` and `henesys.gg`**, if the row is missing, marked "not stored", or the file's "Checked" date is more than 60 days old. One or two searches are enough.
-3. **Opening a page**, only if the search result lacks the figure. These sites refuse many AI tools. If one refuses, don't retry it or try to get around the block.
+3. **Opening a page**, only if the search result lacks the figure. The WebFetch tool can usually open henesys.gg and meowdb.com. Plain requests such as `curl` are refused, and so is cozy.markets. If a site refuses, don't retry it or try to get around the block.
 
 Prices are never stored: always look them up.
 

@@ -15,8 +15,8 @@ The **item** is enough to answer. Ask first only if it is missing or fits severa
 
 Use the first one that works:
 
-1. **Data API**, if the `COZY_KEY` environment variable is set. It is the most current.
-2. **Web search** `"<item name>" price`, limited to `cozy.markets`. Results can be days old and may not name the world, so give the date shown and say both. If two figures in the result disagree, give the range. If the lowest listing is far from the usual price, ignore it.
+1. **Data API**, if the `COZY_KEY` environment variable is set (check once with `printenv COZY_KEY | wc -c`; 0 means it isn't). It is the most current.
+2. **Web search** `"<item name>" price`, limited to `cozy.markets`. Results can be days old and may not name the world, so give the date if one is shown, and say when the date or world isn't stated. If two figures in the result disagree, give the range. If the lowest listing is far from the usual price, ignore it.
 3. **The item's page**, `https://cozy.markets/items/<item_id>`, only if the search shows no price. It often refuses AI tools. If it does, don't retry.
 
 The API has no name search, so filter the full list:

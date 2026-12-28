@@ -13,6 +13,8 @@ The **quest name** is enough. An NPC or quest item also works: if several quests
 
 ## 2. Look the quest up
 
+A stored row with its tasks filled in is complete: answer from it without going online.
+
 1. Search `references/quests.md` by quest or NPC name, for example `grep -i "weird medicine" references/quests.md`.
 2. Not there, or marked "not stored": one web search, `"<quest name>" quest MapleStory Classic`, limited to `henesys.gg` and `meowdb.com`. Search once more only if the card still has a gap.
 3. Open the page only if the search result misses something the player asked for. If the site refuses, don't retry.
