@@ -16,6 +16,7 @@ Good answers depend on the player's situation. Find out what is missing first, t
 | Where do my AP go? | `maplestory-stats` | Class, level, current stats, gear to equip |
 | Which skills do I put SP into, and in what order? | `maplestory-skill-points` | Class and job, level, current skill levels, unspent SP, main goal |
 | Where should I grind or level? | `maplestory-grinding` | Class, level, current town, solo or party |
+| How do I do this quest? What does it give, and which quests pair with it? | `maplestory-quests` | Quest name (or its NPC, monster or item) |
 
 For a question that spans several, collect everything in one message, then use the skills in the order the player needs them (for example grinding map, then the route to it).
 
@@ -36,4 +37,4 @@ Example: "Where should I train?" gets:
 - State facts from a source you opened in this conversation, and link it. If you could not check something, say so.
 - Lead with the answer. Put sources at the end.
 
-For topics with no skill here (quests, drops), use the same steps: ask what is missing, search, cite.
+For topics with no skill here (such as drops), use the same steps: ask what is missing, search, cite.

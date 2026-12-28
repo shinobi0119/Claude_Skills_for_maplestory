@@ -10,6 +10,7 @@ Skills that help an AI agent answer questions about global MapleStory Classic Wo
 | `maplestory-stats` | Where should my AP go? |
 | `maplestory-skill-points` | Which skills should I put SP into, and in what order? |
 | `maplestory-grinding` | Where should I train? |
+| `maplestory-quests` | What does this quest need, is the reward valuable, and which quests pair with it? |
 
 ## Install
 
