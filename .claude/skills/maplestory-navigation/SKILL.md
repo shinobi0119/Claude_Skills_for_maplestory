@@ -5,47 +5,37 @@ description: Use when a MapleStory Classic World player asks where an NPC, monst
 
 # MapleStory Classic Navigation
 
-Give a map-by-map route from where the player is. Every step must come from a source, because one wrong portal sends the player somewhere else.
+Give a map-by-map route. Every step must come from the stored file or a source, because one wrong portal sends the player somewhere else.
 
-## 1. Ask first
+## 1. Starting point
 
-You need the **destination** and the **player's current map**. If the current map is missing, ask and wait:
+If the player gave their current map, start there. If not, don't ask first: start from the taxi town with the fewest maps to walk, say so, and end with "Tell me your current map if you want the route from there."
 
-> Which map or town are you in right now? (The name is at the top of your minimap.)
+Ask before answering only if the name fits several different NPCs, monsters or maps.
 
-Also ask which one they mean if the name fits several NPCs, monsters or maps.
+## 2. Find the route
 
-## 2. Find the destination
+1. Search `references/routes.md` for the destination, for example `grep -i "sleepywood" references/routes.md`. It has towns, common routes and NPC locations. A route also covers every map along it.
+2. Not there: web search `"<name>" map MapleStory Classic how to get there`, limited to `meowdb.com` and `henesys.gg`. Their map pages list routes portal by portal, and search results usually quote them.
+3. Open the page only if the search result misses a step. Use WebFetch. If the site refuses, don't retry.
 
-Use a Classic World database, and search by the exact name:
-
-- https://meowdb.com/msclassic/maps/all (all maps by region; also has monster and NPC databases)
-- https://mapleclassic.wiki
-- Web search: `MapleStory Classic World "<name>" map location`
-
-An NPC usually has one map. A monster often has several: choose the one that is closest or has the most spawns, and mention one alternative.
-
-## 3. Build the route
-
-1. Open the destination's map page and note its connected maps and portals.
-2. Work back map by map until you reach the player's map, or a town they can travel to.
-3. Between towns, check the transport options (taxi, ship, warp NPC) and their cost or level limits.
-4. Check that each pair of neighbouring maps is connected in the source.
+Combine pieces where it helps: taxi to the nearest town, then the stored route.
 
 If one connection can't be confirmed, give the route up to there, mark the gap, and suggest the in-game world map (W by default). Never fill a gap with a guess.
 
-## 4. Answer in this shape
+## 3. Answer in this shape
 
 ```
 **<Target>** is in **<Map>** (<region>).
 
-From <current map>:
-1. Take the <left/right/top/named> portal to **<Map A>**.
-2. In **<Map A>**, <what to do> to reach **<Map B>**.
-3. Arrive at **<Map>**. <Target> is <position in the map, if the source says>.
+From <start>:
+1. In <start>, take the <position> portal to **<Map A>**.
+2. In <Map A>, take the <position> portal to **<Map B>**.
+3. ...
+4. Arrive at **<Map>**. <Target> is <position in the map, if known>.
 
-Watch out: <dangerous monsters or level limits on the way, if any>
+Watch out: <dangerous monsters or hidden portals, if any>
 Source: <links>
 ```
 
-Leave out a portal's side if the source doesn't give it, and name the next map instead.
+Leave out a portal's side if it isn't known, and name the next map instead. For a monster on several maps, choose the closest or the one with the most spawns, and mention one alternative.

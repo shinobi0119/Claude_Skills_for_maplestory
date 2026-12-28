@@ -7,15 +7,19 @@ description: Use when a MapleStory Classic World player asks what an item, scrol
 
 Refer to **https://cozy.markets/items** for information about MapleStory Classic items and their prices. Never give a price from memory.
 
-## 1. Ask first
+## 1. What you need
 
-You need the **item** and the **world** (Windia or Zenith; prices differ). For equipment, also ask whether it is clean (never scrolled), or its stats and slots left. Ask for everything missing in one message, then wait.
+The **item** is enough to answer. Ask first only if it is missing or fits several items. If the player didn't say their **world**, use Windia, say so, and offer Zenith (prices differ). For equipment with no details, give the clean (never scrolled) price if there is one, and say that stats and scrolls change it.
 
 ## 2. Look the item up
 
-**Start with the items page.** Open https://cozy.markets/items, find the item by name, and open its own page (`https://cozy.markets/items/<item_id>`). Check that the page shows the player's world. If you only have web search, search `site:cozy.markets/items "<item name>"`; a search result can be old, so say so if you quote one.
+Use the first one that works:
 
-**Use the Data API** if the page won't open or lacks what you need, and the `COZY_KEY` environment variable is set. The API has no name search, so filter the full list:
+1. **Data API**, if the `COZY_KEY` environment variable is set (check once with `printenv COZY_KEY | wc -c`; 0 means it isn't). It is the most current.
+2. **Web search** `"<item name>" price`, limited to `cozy.markets`. Results can be days old and may not name the world, so give the date if one is shown, and say when the date or world isn't stated. If two figures in the result disagree, give the range. If the lowest listing is far from the usual price, ignore it.
+3. **The item's page**, `https://cozy.markets/items/<item_id>`, only if the search shows no price. It often refuses AI tools. If it does, don't retry.
+
+The API has no name search, so filter the full list:
 
 ```bash
 curl -sS --fail-with-body --compressed -H "Authorization: Bearer $COZY_KEY" \
@@ -51,11 +55,11 @@ These are the API's field names. On the items page, use the figure that means th
 
 ## 5. Answer in this shape
 
-> **Ilbi Throwing Stars** (Windia): about **21,000,000 mesos** per set.
-> Based on sales over the last day (412 sold this week). Updated 27 Dec, 18:04 UTC.
-> [Prices from Cozy Markets](https://cozy.markets/items/300)
+> **<Item>** (<world>): about **<price> mesos** <per set, if throwing stars or bullets>.
+> Based on <sales or listings> over <period> (<count>). Updated <date and time>.
+> [Prices from Cozy Markets](<item page link>)
 
-Take every number from the page or API, not from this example. Link the item's page. Call the price an estimate. If the player named a price, say how far above or below it is, in percent.
+Link the item's page. Call the price an estimate. If the player named a price, say how far above or below it is, in percent.
 
 **Sellers** (API `/scammers`): ignore labels whose `until` has passed. Report the `level` ("scam" is repeated or planned, "caution" is one confirmed case), the `evidence` and the `until` date. If `source` is "manual", the name was typed by hand and may not be the real character, so say that. No label means "not on the list", not "safe".
 
@@ -65,7 +69,7 @@ Tell the player what went wrong and give them https://cozy.markets/items to chec
 
 | Problem | Do |
 |---|---|
-| Page shows "Just a moment..." or a 403 web page | It's the site's bot check. Don't try to get around it. Use the API if `COZY_KEY` is set, otherwise ask the player to look |
+| Page shows "Just a moment..." or a 403 web page | It's the site's bot check. Don't try to get around it. Use the API if `COZY_KEY` is set, then web search, and only then ask the player to look |
 | API 401 or 403 with a JSON error | The key is missing, old or no longer approved. See Setup |
 | API 404 | No usual price right now |
 | API 429 | Wait a minute, retry once |
