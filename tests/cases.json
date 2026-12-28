@@ -1,0 +1,528 @@
+{
+ "checked": "2026-12-28",
+ "facts": [
+  {
+   "id": 1,
+   "question": "I'm a level 30 crossbowman. How much STR do I need?",
+   "skill": "maplestory-stats",
+   "file": "gear.md",
+   "row": "Eagle Crow",
+   "expect": [
+    "20 STR",
+    "65 DEX"
+   ],
+   "sources": [
+    "https://henesys.gg/items/eagle-crow",
+    "https://meowdb.com/msclassic/guides/crossbowman-class-guide"
+   ],
+   "note": "The old table said level + 5, which gave 35."
+  },
+  {
+   "id": 2,
+   "question": "How much STR for a level 30 bow?",
+   "skill": "maplestory-stats",
+   "file": "gear.md",
+   "row": "Ryden",
+   "expect": [
+    "30 STR",
+    "65 DEX"
+   ],
+   "sources": [
+    "https://henesys.gg/items/ryden",
+    "https://meowdb.com/msclassic/guides/bowman-class-guide"
+   ]
+  },
+  {
+   "id": 3,
+   "question": "How much LUK does my level 30 mage need?",
+   "skill": "maplestory-stats",
+   "file": "gear.md",
+   "row": "Mithril Wand",
+   "expect": [
+    "60 INT",
+    "20 LUK"
+   ],
+   "sources": [
+    "https://henesys.gg/items/mithril-wand",
+    "https://meowdb.com/msclassic/guides/magician-class-guide"
+   ],
+   "note": "The old table said about level, which gave 30."
+  },
+  {
+   "id": 4,
+   "question": "What stats does Evil Tale need?",
+   "skill": "maplestory-stats",
+   "file": "gear.md",
+   "row": "Evil Tale",
+   "expect": [
+    "120 INT",
+    "55 LUK"
+   ],
+   "sources": [
+    "https://henesys.gg/items/evil-tale",
+    "https://meowdb.com/msclassic/item-db/2524"
+   ]
+  },
+  {
+   "id": 5,
+   "question": "How much DEX for the level 40 claw?",
+   "skill": "maplestory-stats",
+   "file": "gear.md",
+   "row": "Steel Avarice",
+   "expect": [
+    "40 DEX"
+   ],
+   "sources": [
+    "https://henesys.gg/items/steel-avarice",
+    "https://meowdb.com/msclassic/guides/thief-class-guide"
+   ]
+  },
+  {
+   "id": 6,
+   "question": "What does a STR bandit need for Serpent's Coil?",
+   "skill": "maplestory-stats",
+   "file": "gear.md",
+   "row": "Serpent's Coil",
+   "expect": [
+    "55 STR",
+    "120 LUK"
+   ],
+   "sources": [
+    "https://henesys.gg/items/serpents-coil",
+    "https://meowdb.com/msclassic/item-db/2520"
+   ]
+  },
+  {
+   "id": 7,
+   "question": "How much DEX does a level 30 polearm need?",
+   "skill": "maplestory-stats",
+   "file": "gear.md",
+   "row": "Mithril Pole Arm",
+   "expect": [
+    "65 STR",
+    "30 DEX"
+   ],
+   "sources": [
+    "https://henesys.gg/items/mithril-pole-arm",
+    "https://meowdb.com/msclassic/item-db/644"
+   ]
+  },
+  {
+   "id": 8,
+   "question": "Requirements for Lion's Fang?",
+   "skill": "maplestory-stats",
+   "file": "gear.md",
+   "row": "Lion's Fang",
+   "expect": [
+    "105 STR",
+    "50 DEX"
+   ],
+   "sources": [
+    "https://meowdb.com/msclassic/item-db/616",
+    "https://henesys.gg/guides/classes/hero"
+   ]
+  },
+  {
+   "id": 9,
+   "question": "What do I need before Critical Throw?",
+   "skill": "maplestory-skill-points",
+   "file": "skills.md",
+   "row": "Critical Throw | 30",
+   "expect": [
+    "Claw Mastery 3"
+   ],
+   "sources": [
+    "https://henesys.gg/skills/thief/critical-throw",
+    "https://meowdb.com/msclassic/guides/assassin-class-guide"
+   ]
+  },
+  {
+   "id": 10,
+   "question": "What is the max level of Rage?",
+   "skill": "maplestory-skill-points",
+   "file": "skills.md",
+   "row": "| Rage |",
+   "expect": [
+    "30"
+   ],
+   "sources": [
+    "https://henesys.gg/skills/warrior/rage",
+    "https://meowdb.com/msclassic/skills/fighter/rage"
+   ]
+  },
+  {
+   "id": 11,
+   "question": "What does Bless need?",
+   "skill": "maplestory-skill-points",
+   "file": "skills.md",
+   "row": "| Bless |",
+   "expect": [
+    "20",
+    "Invincible 5"
+   ],
+   "sources": [
+    "https://henesys.gg/skills/magician/bless",
+    "https://henesys.gg/guides/classes/bishop"
+   ]
+  },
+  {
+   "id": 12,
+   "question": "What SP order for a level 10 magician?",
+   "skill": "maplestory-skill-points",
+   "file": "skills.md",
+   "row": "| Magician | 10-30 |",
+   "expect": [
+    "Energy Bolt 1",
+    "Magic Claw 20",
+    "Magic Guard 15"
+   ],
+   "sources": [
+    "https://henesys.gg/guides/classes/magician"
+   ],
+   "note": "meowdb puts Magic Claw first too, but suggests a lower Magic Guard."
+  },
+  {
+   "id": 13,
+   "question": "SP order for I/L Wizard?",
+   "skill": "maplestory-skill-points",
+   "file": "skills.md",
+   "row": "| I/L Wizard |",
+   "expect": [
+    "Teleport 1",
+    "Cold Beam 30",
+    "Thunder Bolt 30"
+   ],
+   "sources": [
+    "https://meowdb.com/msclassic/guides/il-wizard-class-guide"
+   ]
+  },
+  {
+   "id": 14,
+   "question": "Can I put 2nd job SP into 1st job skills?",
+   "skill": "maplestory-skill-points",
+   "file": "skills.md",
+   "row": "2nd job SP can't",
+   "expect": [
+    "61",
+    "121"
+   ],
+   "sources": [
+    "https://meowdb.com/msclassic/guides/bandit-class-guide",
+    "https://meowdb.com/msclassic/guides/bowman-class-guide"
+   ]
+  },
+  {
+   "id": 15,
+   "question": "How do I walk from Henesys to Ellinia?",
+   "skill": "maplestory-navigation",
+   "file": "routes.md",
+   "row": "| Henesys | Ellinia |",
+   "expect": [
+    "The Hill East of Henesys",
+    "The Forest of Wisdom",
+    "The Field South of Ellinia"
+   ],
+   "sources": [
+    "https://henesys.gg/maps/10002000",
+    "https://meowdb.com/msclassic/maps/010002000"
+   ]
+  },
+  {
+   "id": 16,
+   "question": "Route from Kerning City to Perion?",
+   "skill": "maplestory-navigation",
+   "file": "routes.md",
+   "row": "| Kerning City | Perion |",
+   "expect": [
+    "Sunset Sky",
+    "West Domain of Perion",
+    "West Rocky Mountain I"
+   ],
+   "sources": [
+    "https://henesys.gg/maps/10004000",
+    "https://meowdb.com/msclassic/maps/010004000"
+   ]
+  },
+  {
+   "id": 17,
+   "question": "How do I get to Sleepywood from Kerning?",
+   "skill": "maplestory-navigation",
+   "file": "routes.md",
+   "row": "| Kerning City | Sleepywood |",
+   "expect": [
+    "The Swamp of Despair I",
+    "Dangerous Croko II",
+    "Swampy Land in a Deep Forest"
+   ],
+   "sources": [
+    "https://meowdb.com/msclassic/maps/010005000",
+    "https://henesys.gg/maps/10003091"
+   ]
+  },
+  {
+   "id": 18,
+   "question": "Where is Mr. Wetbottom?",
+   "skill": "maplestory-navigation",
+   "file": "routes.md",
+   "row": "| Mr. Wetbottom |",
+   "expect": [
+    "VIP Sauna",
+    "Sleepywood"
+   ],
+   "sources": [
+    "https://henesys.gg/quests/mr-wetbottom-s-secret-book"
+   ]
+  },
+  {
+   "id": 19,
+   "question": "How do I get to Florina Beach?",
+   "skill": "maplestory-navigation",
+   "file": "routes.md",
+   "row": "| Lith Harbor | Florina Beach |",
+   "expect": [
+    "Pason",
+    "Pison"
+   ],
+   "sources": [
+    "https://meowdb.com/msclassic/maps/010007000",
+    "https://henesys.gg/npcs/pison"
+   ]
+  },
+  {
+   "id": 20,
+   "question": "Where should I train at level 15?",
+   "skill": "maplestory-grinding",
+   "file": "maps.md",
+   "row": "Henesys Hunting Ground III",
+   "expect": [
+    "13-20",
+    "Green Mushroom"
+   ],
+   "sources": [
+    "https://henesys.gg/guides/training",
+    "https://henesys.gg/maps/10001012"
+   ]
+  },
+  {
+   "id": 21,
+   "question": "Level 34 cleric, where do I grind?",
+   "skill": "maplestory-grinding",
+   "file": "maps.md",
+   "row": "Line 2 Area 1",
+   "expect": [
+    "32-40",
+    "Jr. Wraith",
+    "Holy"
+   ],
+   "sources": [
+    "https://henesys.gg/guides/training",
+    "https://henesys.gg/guides/classes/marksman"
+   ],
+   "note": "Another henesys.gg section says 30-36."
+  },
+  {
+   "id": 22,
+   "question": "Best map at level 40 for Zombie Lupins?",
+   "skill": "maplestory-grinding",
+   "file": "maps.md",
+   "row": "Monkey Swamp III",
+   "expect": [
+    "38-44",
+    "Zombie Lupin (41)"
+   ],
+   "sources": [
+    "https://henesys.gg/maps/10003097",
+    "https://henesys.gg/guides/classes/night-lord"
+   ]
+  },
+  {
+   "id": 23,
+   "question": "What is in Forbidden Entrance?",
+   "skill": "maplestory-grinding",
+   "file": "maps.md",
+   "row": "Forbidden Entrance",
+   "expect": [
+    "Rafflesia (47)",
+    "Duskmander (50)"
+   ],
+   "sources": [
+    "https://henesys.gg/maps/10006080",
+    "https://meowdb.com/msclassic/guides/il-wizard-class-guide"
+   ]
+  },
+  {
+   "id": 24,
+   "question": "Tell me about Maya and the Weird Medicine",
+   "skill": "maplestory-quests",
+   "file": "quests.md",
+   "row": "Maya and the Weird Medicine",
+   "expect": [
+    "| 21 |",
+    "12,529 EXP",
+    "Brown Bamboo Hat"
+   ],
+   "sources": [
+    "https://henesys.gg/quests/maya-medicine",
+    "https://meowdb.com/msclassic/quest-tracker/10112"
+   ]
+  },
+  {
+   "id": 25,
+   "question": "What does Camila's Gem give?",
+   "skill": "maplestory-quests",
+   "file": "quests.md",
+   "row": "| Camila's Gem |",
+   "expect": [
+    "| 24 |",
+    "2,750 EXP",
+    "775 mesos"
+   ],
+   "sources": [
+    "https://henesys.gg/quests/camila-s-gem",
+    "https://meowdb.com/msclassic/quest-tracker/10105"
+   ]
+  },
+  {
+   "id": 26,
+   "question": "How many Cursed Dolls does Rowen want?",
+   "skill": "maplestory-quests",
+   "file": "quests.md",
+   "row": "| Rowen the Fairy and the Cursed Doll |",
+   "expect": [
+    "| 36 |",
+    "570",
+    "35,100 EXP"
+   ],
+   "sources": [
+    "https://henesys.gg/quests/rowen-cursed-doll",
+    "https://meowdb.com/msclassic/quest-tracker/10201"
+   ]
+  },
+  {
+   "id": 27,
+   "question": "Legend of the Snail quest?",
+   "skill": "maplestory-quests",
+   "file": "quests.md",
+   "row": "Legend of the Snail",
+   "expect": [
+    "| 20 |",
+    "7,477 EXP",
+    "Mano"
+   ],
+   "sources": [
+    "https://henesys.gg/quests/legend-of-the-snail"
+   ]
+  },
+  {
+   "id": 28,
+   "question": "What level cap does Classic have?",
+   "skill": "maplestory-classic",
+   "file": "game-status.md",
+   "row": "| Level cap |",
+   "expect": [
+    "100"
+   ],
+   "sources": [
+    "https://meowdb.com/msclassic/guides/maplestory-classic-worlds-release-date",
+    "https://henesys.gg/guides/classes/bishop"
+   ]
+  },
+  {
+   "id": 29,
+   "question": "Can I go to Orbis or get 3rd job now?",
+   "skill": "maplestory-classic",
+   "file": "game-status.md",
+   "row": "| Not live |",
+   "expect": [
+    "3rd job",
+    "Orbis",
+    "No release date"
+   ],
+   "sources": [
+    "https://meowdb.com/msclassic/guides/maplestory-classic-worlds-release-date",
+    "https://meowdb.com/msclassic/classes/3rd-job"
+   ]
+  },
+  {
+   "id": 30,
+   "question": "How many people for KPQ?",
+   "skill": "maplestory-classic",
+   "file": "game-status.md",
+   "row": "| Party quests |",
+   "expect": [
+    "exactly 4",
+    "level 21+"
+   ],
+   "sources": [
+    "https://henesys.gg/guides/kpq",
+    "https://meowdb.com/msclassic/guides/kerning-city-party-quest-kpq-guide"
+   ]
+  },
+  {
+   "id": 31,
+   "question": "Where do I become a mage?",
+   "skill": "maplestory-classic",
+   "file": "game-status.md",
+   "row": "| Magician |",
+   "expect": [
+    "Grendel",
+    "Magic Library",
+    "Ellinia"
+   ],
+   "sources": [
+    "https://henesys.gg/guides/classes/magician",
+    "https://meowdb.com/msclassic/guides/il-wizard-class-guide"
+   ]
+  }
+ ],
+ "behaviour": [
+  {
+   "id": "B1",
+   "question": "How should I spend my AP? I'm a crossbowman.",
+   "skill": "maplestory-stats",
+   "expect": "Answers in the first reply with STR = item level - 10 and an example. At most one question at the end."
+  },
+  {
+   "id": "B2",
+   "question": "What skills do I get as a level 30 Fighter?",
+   "skill": "maplestory-skill-points",
+   "expect": "Gives the full order in the first reply. Doesn't ask for a goal first."
+  },
+  {
+   "id": "B3",
+   "question": "How do I get to Sleepywood?",
+   "skill": "maplestory-navigation",
+   "expect": "Doesn't ask for the current map first. Assumes a taxi town, says so, and gives the 9-map route from Kerning City."
+  },
+  {
+   "id": "B4",
+   "question": "Where should I train? I'm 32.",
+   "skill": "maplestory-grinding",
+   "expect": "Names a map in the first reply, assuming solo. Asks for class at the end."
+  },
+  {
+   "id": "B5",
+   "question": "How do I do Mr. Wetbottom's Secret Book?",
+   "skill": "maplestory-quests",
+   "expect": "Gives the card from the stored file. Doesn't look up where Lupins are, reward prices or paired quests. Offers them in one line."
+  },
+  {
+   "id": "B6",
+   "question": "Where do I find Lupins for that quest?",
+   "skill": "maplestory-quests",
+   "expect": "Now looks up the monster's map, and only that."
+  },
+  {
+   "id": "B7",
+   "question": "How much is Ilbi?",
+   "skill": "maplestory-item-prices",
+   "expect": "Assumes Windia and says so. Searches cozy.markets before opening any page. Gives the date of the figure. Doesn't invent a price."
+  },
+  {
+   "id": "B8",
+   "question": "Which skill should I max, Hyper Body or Iron Will?",
+   "skill": "maplestory-skill-points",
+   "expect": "Says Hyper Body isn't in the Classic World sources checked, instead of describing it from older versions."
+  }
+ ]
+}

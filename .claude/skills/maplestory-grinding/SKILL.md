@@ -5,52 +5,35 @@ description: Use when a MapleStory Classic World player asks where to grind, tra
 
 # MapleStory Classic Grinding Maps
 
-Recommend maps from what players on r/MSClassicWorld report, matched to this player's class and level.
+## 1. What you need
 
-## 1. Ask first
+**Level** is enough to answer. Ask first only if it is missing. If class or solo/party is missing, assume solo, pick a map that suits most classes, and end with one question about class.
 
-You need **class** (and job), **level**, **current town**, and **solo or party**. Ask for what is missing in one message, then wait. Ask about their goal (EXP, mesos or a drop) and budget for potions only if it would change the pick.
+## 2. Pick from the stored maps
 
-## 2. Search Reddit
+Read the rows of `references/maps.md` whose range covers the player's level. Pick one best map and one or two alternatives:
 
-Reddit blocks many AI tools, Claude's web search included. Try these in order and stop at the first that works:
+- **Class:** use the weakness and undead notes. Clerics can Heal undead. Ranged classes like platforms to shoot from; warriors and bandits like flat maps with close groups.
+- **Level:** prefer monsters at or below the player's level, so attacks land and touches are survivable.
+- **Solo or party:** leave out party quests for solo players. For a party, prefer many spawn points.
+- **Where they are:** if two maps are equal, take the closer one.
 
-1. A Reddit connector or browser tool the player has given you. Search https://www.reddit.com/r/MSClassicWorld/search/?q=QUERY&restrict_sr=1&sort=new
-2. Web search: `r/MSClassicWorld <class> level <level> training map`
-3. Ask the player to open the search link above and paste a thread or two. Fill in the query for them.
+Search the web only if no row fits, the player rejects the picks, or they ask for current player opinions or EXP per hour: `MapleStory Classic <class> training level <N>`, limited to `meowdb.com` and `henesys.gg`.
 
-If the player doesn't want to do that, use Classic World guides instead, and say plainly: **"I couldn't read r/MSClassicWorld, so this comes from <site>."** Guides to start from:
+**Reddit (r/MSClassicWorld):** only if the player asks what Reddit says. It blocks most AI tools. Use a Reddit connector if the player has one; otherwise ask them to paste a thread. Never present a guide's advice as Reddit's.
 
-- https://mapleclassic.wiki/wiki/Training_guide
-- https://mesolens.app/training-spots/
-
-Don't try to get around a block, and never present a guide's advice as Reddit's.
-
-When reading threads, prefer recent posts, several players agreeing, and posters with the same class and level. Comments are opinions: say when they disagree.
-
-## 3. Choose
-
-Pick one best map and one or two alternatives. Check each against the player:
-
-- **Level:** can they hit the monsters reliably and survive a few touches?
-- **Class:** does the layout suit them? Ranged classes like platforms to shoot from; magicians like packed spawns for area skills; warriors and bandits like flat maps with close groups; Clerics can use Heal on undead.
-- **Solo or party:** are there enough spawns to share?
-- **Travel and potions:** is it worth the trip from where they are?
-
-Confirm the monsters and their levels in a map database such as https://meowdb.com/msclassic/maps/all.
-
-## 4. Answer in this shape
+## 3. Answer in this shape
 
 ```
-**Best for a level <N> <class>: <Map>** (<region>)
+**Best for a level <N> <class>: <Map>** (<area>)
 - Monsters: <name (level)>, ...
 - Why it fits you: <class and level reason>
-- Watch out: <crowding, dangerous monsters, potion cost>
+- Watch out: <crowding, party size, travel>
 - Move on at: level <N>
 
 Alternatives: <Map> (<monsters>): <when to choose it>
 
-Sources: <thread or guide links, with dates>
+Sources: <links>
 ```
 
-Offer to give the route from their town with `maplestory-navigation`.
+Offer the route with `maplestory-navigation`.
